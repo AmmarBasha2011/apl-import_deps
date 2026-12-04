@@ -1,0 +1,20 @@
+{
+  "name": "import_deps",
+  "package": "import_deps",
+  "version": "1.0.0",
+  "title": "مكتبة import_deps — مكتبة import_deps للغة APL للغة APL",
+  "description": "مكتبة import_deps للغة APL. كلمات عربية للغة APL تلف حزمة import_deps.",
+  "entry": "import_deps_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "import_deps"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "import_deps"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-import_deps"
+}
