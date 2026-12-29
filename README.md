@@ -1,3 +1,5 @@
+Last updated: 2026-12-04
+
 # مكتبة import_deps للغة APL
 
 مكتبة import_deps للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `import_deps`.
